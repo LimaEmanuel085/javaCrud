@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: javaCrud
+  datasource:
+    url: jdbc:postgresql://localhost:5432/java_crud
+    username: ${DATABASE_USERNAME}
+    password: ${DATABASE_PASSWORD}
+
+  jpa:
+    hibernate:
+      #create-drop: cria as tabelas no banco de dados quando a aplicação iniciar e as remove quando a aplicação for finalizada
+      #update: atualiza as tabelas no banco de dados de acordo com as entidades, sem remover os dados existentes
+      #validate: valida as tabelas no banco de dados de acordo com as entidades, sem fazer alterações
+      #create-only: cria as tabelas no banco de dados quando a aplicação iniciar, sem remover as tabelas existentes
+      #truncate: remove os dados das tabelas no banco de dados quando a aplicação iniciar, sem remover as tabelas
+      ddl-auto: create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true #formata o SQL gerado pelo Hibernate para facilitar a leitura
+
+kind: Application
