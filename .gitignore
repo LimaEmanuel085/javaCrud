@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Arquivos adicionados por mim ###
+.mvnw
+mvnw.cmd
+.gitattributes
